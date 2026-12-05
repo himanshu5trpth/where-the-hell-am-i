@@ -1,0 +1,17 @@
+{
+  "name": "where-the-hell-am-i-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "metadata": {
+    "description": "Understand any codebase without reading 500 files.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "where-the-hell-am-i",
+      "source": "./",
+      "description": "Generates interactive codebase maps, explains file and function connections, traces data flows, and builds interactive onboarding tutorials."
+    }
+  ]
+}

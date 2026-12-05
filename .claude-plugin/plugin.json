@@ -1,0 +1,18 @@
+{
+  "name": "where-the-hell-am-i",
+  "version": "0.1.0",
+  "description": "Understand any codebase without reading 500 files. Generates interactive codebase maps, explains file and function connections, traces data movement, and builds interactive onboarding tutorials.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "repository": "https://github.com/himanshu5trpth/where-the-hell-am-i",
+  "license": "MIT",
+  "keywords": [
+    "codebase-map",
+    "developer-onboarding",
+    "static-analysis",
+    "data-flow",
+    "interactive-tutorial",
+    "developer-tools"
+  ]
+}

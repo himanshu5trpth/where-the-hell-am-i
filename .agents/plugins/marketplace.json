@@ -1,0 +1,20 @@
+{
+  "name": "where-the-hell-am-i",
+  "interface": {
+    "displayName": "Where the Hell Am I?"
+  },
+  "plugins": [
+    {
+      "name": "where-the-hell-am-i",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

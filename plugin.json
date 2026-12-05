@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "where-the-hell-am-i",
+  "version": "0.1.0",
+  "description": "Understand any codebase without reading 500 files. Generates interactive codebase maps, explains file and function connections, traces data movement, and builds interactive onboarding tutorials.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "repository": "https://github.com/himanshu5trpth/where-the-hell-am-i",
+  "license": "MIT",
+  "homepage": "https://github.com/himanshu5trpth/where-the-hell-am-i"
+}

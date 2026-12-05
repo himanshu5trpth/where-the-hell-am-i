@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "where-the-hell-am-i"
+version = "0.1.0"
+description = "Understand any codebase without reading 500 files: interactive codebase maps, file/function connections, data-flow traces, and onboarding tutorials."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Himanshu Tripathi" }]
+requires-python = ">=3.10"
+keywords = [
+  "codebase-map",
+  "developer-onboarding",
+  "static-analysis",
+  "data-flow",
+  "interactive-tutorial",
+  "cli",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Documentation",
+]
+
+[project.scripts]
+whereami = "where_the_hell_am_i.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/himanshu5trpth/where-the-hell-am-i"
+Repository = "https://github.com/himanshu5trpth/where-the-hell-am-i"
+Issues = "https://github.com/himanshu5trpth/where-the-hell-am-i/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,9 @@
+{
+  "max_files": 500,
+  "max_depth": 5,
+  "exclude": [
+    "*.min.js",
+    "generated/*",
+    "migrations/*"
+  ]
+}
